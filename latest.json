@@ -1,0 +1,7 @@
+{
+ "version": "0.3.0",
+ "host": "raw.githubusercontent.com",
+ "path": "/csh-sajuseyo/hangyeote-release/main/setup/hangyeote-trial-0.3.0-setup.exe",
+ "sha256": "fa93bbbd1808bdadb17c3bec5ef01859958fa8267a6a7095d34d409608460834",
+ "sig": "3bb37015e05c62ce9da52b84d8824aae0bd0deede926832fbd8b0112d65aef2622ffd4383cb2e752a63a8fe60275c0fb5254fd991ddc6ac410bc55c7b7e8011f"
+}
