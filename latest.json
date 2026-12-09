@@ -1,7 +1,7 @@
 {
- "version": "0.4.2",
+ "version": "0.5.0",
  "host": "raw.githubusercontent.com",
- "path": "/csh-sajuseyo/hangyeote-release/main/setup/hangyeote-trial-0.4.2-setup.exe",
- "sha256": "4d7fe797d2b09f4fd4e089ff176fd88b32c8cef3192f440771362aa6c8140418",
- "sig": "d65a1a70fd1ad638735af69d8f052cc69970a353b4024c701d02652eba27da79d1aaa62961537fbe92b297536c1e93a496daf808668107e8e3edc21fd5548b0c"
+ "path": "/csh-sajuseyo/hangyeote-release/main/setup/hangyeote-trial-0.5.0-setup.exe",
+ "sha256": "70bee3b21ef78f2768ba243e62fa70e3994f0892b99968b2677d534db879d830",
+ "sig": "5a895280420bd72b9fc5520e1c897deaadeca69c110756896435e9ad2da04ca0a91a7ab26851dc1e2130b26e534e310d776d73f8bf4a6b7e05aacae7c210c076"
 }
